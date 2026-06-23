@@ -415,7 +415,7 @@ export default function App() {
             <p>{notice.message}</p>
             {notice.hash ? (
               <a href={`${explorerBaseUrl}/${notice.hash}`} target="_blank" rel="noreferrer">
-                View transaction {shortenKey(notice.hash)}
+                Verify on explorer {shortenKey(notice.hash)}
                 <ExternalLink size={15} />
               </a>
             ) : null}
