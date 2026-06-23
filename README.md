@@ -66,23 +66,3 @@ http://localhost:5173
 
 - **Transaction Result:**  
   ![Verify Message](assets/verify_message.png)
-
-## Submission Checklist
-
-- [x] Public GitHub repository ready
-- [x] README included
-- [x] Project description included
-- [x] Setup instructions included
-- [x] Freighter wallet setup
-- [x] Stellar Testnet usage
-- [x] Wallet connect functionality
-- [x] Wallet disconnect functionality
-- [x] XLM balance fetch and display
-- [x] Testnet XLM transaction flow
-- [x] Success/failure transaction feedback
-- [x] Transaction hash link after successful payment
-- [x] Screenshots added after running with Freighter
-
-## Notes
-
-This app uses the Stellar Testnet only. Do not use mainnet funds with this project.
