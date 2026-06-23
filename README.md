@@ -1,5 +1,7 @@
 # Stellar White Belt dApp
 
+**Live Demo:** [https://steller-hero-wallet.vercel.app/](https://steller-hero-wallet.vercel.app/)
+
 A Level 1 White Belt submission for the Stellar frontend challenge. This is a polished testnet payment app that connects to Freighter, displays the connected wallet's native XLM balance, requests testnet XLM through Friendbot, and sends XLM payments on Stellar Testnet.
 
 ## Features
@@ -53,21 +55,17 @@ http://localhost:5173
 
 ## Screenshots
 
-Add screenshots here before final submission:
+- **Landing Page:**  
+  ![Landing Page](assets/landing%20page.png)
 
-- Wallet connected state
-- Balance displayed
-- Successful testnet transaction
-- Transaction result shown to the user
+- **Wallet Connected:**  
+  ![Wallet Connected](assets/wallet_connected.png)
 
-Suggested screenshot filenames:
+- **Transaction Signature:**  
+  ![Signature for Transaction](assets/signature_for%20transaction.png)
 
-```text
-screenshots/wallet-connected.png
-screenshots/balance-displayed.png
-screenshots/successful-transaction.png
-screenshots/transaction-result.png
-```
+- **Transaction Result:**  
+  ![Verify Message](assets/verify_message.png)
 
 ## Submission Checklist
 
@@ -83,7 +81,7 @@ screenshots/transaction-result.png
 - [x] Testnet XLM transaction flow
 - [x] Success/failure transaction feedback
 - [x] Transaction hash link after successful payment
-- [ ] Screenshots added after running with Freighter
+- [x] Screenshots added after running with Freighter
 
 ## Notes
 
